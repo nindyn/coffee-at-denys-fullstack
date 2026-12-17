@@ -1,0 +1,4 @@
+# Для Apache: усі запити, що не є файлами, йдуть в index.php
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.php [L]
